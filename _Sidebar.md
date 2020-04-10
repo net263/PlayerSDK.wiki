@@ -6,6 +6,8 @@
 ## 如何开始
 * [直播间设置](https://github.com/net263/PlayerSDK/wiki/%E7%9B%B4%E6%92%AD%E9%97%B4%E8%AE%BE%E7%BD%AE)
 * [进入直播](https://github.com/net263/PlayerSDK/wiki/%E8%BF%9B%E5%85%A5%E7%9B%B4%E6%92%AD)
+* [相关回调](https://github.com/net263/PlayerSDK/wiki/%E7%9B%B8%E5%85%B3%E5%9B%9E%E8%B0%83)
+* [退出直播](https://github.com/net263/PlayerSDK/wiki/%E9%80%80%E5%87%BA%E7%9B%B4%E6%92%AD)
 
 ## 模块
 
