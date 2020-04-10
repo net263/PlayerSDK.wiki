@@ -9,5 +9,6 @@
 
 ## 模块
 
-* [视频](https://github.com/net263/PlayerSDK/wiki/%E8%A7%86%E9%A2%91)
-
+* [视频 Video](https://github.com/net263/PlayerSDK/wiki/%E8%A7%86%E9%A2%91)
+* [文档 Doc](https://github.com/net263/PlayerSDK/wiki/%E6%96%87%E6%A1%A3)
+* [聊天 Chat](https://github.com/net263/PlayerSDK/wiki/%E8%81%8A%E5%A4%A9)
