@@ -20,7 +20,6 @@ Welcome to the PlayerSDK wiki!
 * [日志 Diagnosis](https://github.com/net263/PlayerSDK/wiki/%E6%97%A5%E5%BF%97)
 * [Web布局回调](https://github.com/net263/PlayerSDK/wiki/web%E5%B8%83%E5%B1%80%E5%9B%9E%E8%B0%83)
 * [关键词过滤](https://github.com/net263/PlayerSDK/wiki/%E5%85%B3%E9%94%AE%E8%AF%8D%E8%BF%87%E6%BB%A4)
-* [Web布局回调](https://github.com/net263/PlayerSDK/wiki/web%E5%B8%83%E5%B1%80%E5%9B%9E%E8%B0%83)
 * [红包](https://github.com/net263/PlayerSDK/wiki/%E7%BA%A2%E5%8C%85)
 
 
