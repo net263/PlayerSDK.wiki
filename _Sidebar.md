@@ -22,6 +22,10 @@
 
 ## 点播模块(录播)
 
+* [参数配置-点播](https://github.com/net263/PlayerSDK/wiki/%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE---%E7%82%B9%E6%92%AD)
+* [点播播放](https://github.com/net263/PlayerSDK/wiki/%E7%82%B9%E6%92%AD%E6%92%AD%E6%94%BE)
+* [点播件下载](https://github.com/net263/PlayerSDK/wiki/%E7%82%B9%E6%92%AD%E4%BB%B6%E4%B8%8B%E8%BD%BD)
+
 ## FAQ
 
 * [常见错误](https://github.com/net263/PlayerSDK/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF)
