@@ -31,7 +31,3 @@ Welcome to the PlayerSDK wiki!
 ## FAQ
 
 * [常见错误](https://github.com/net263/PlayerSDK/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF)
-
-## FAQ
-
-* [常见错误](https://github.com/net263/PlayerSDK/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF)
