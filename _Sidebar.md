@@ -9,7 +9,7 @@
 * [相关回调](https://github.com/net263/PlayerSDK/wiki/%E7%9B%B8%E5%85%B3%E5%9B%9E%E8%B0%83)
 * [退出直播](https://github.com/net263/PlayerSDK/wiki/%E9%80%80%E5%87%BA%E7%9B%B4%E6%92%AD)
 
-## 模块
+## 直播模块(实时直播)
 
 * [视频 Video](https://github.com/net263/PlayerSDK/wiki/%E8%A7%86%E9%A2%91)
 * [文档 Doc](https://github.com/net263/PlayerSDK/wiki/%E6%96%87%E6%A1%A3)
@@ -20,6 +20,7 @@
 * [关键词过滤](https://github.com/net263/PlayerSDK/wiki/%E5%85%B3%E9%94%AE%E8%AF%8D%E8%BF%87%E6%BB%A4)
 * [红包](https://github.com/net263/PlayerSDK/wiki/%E7%BA%A2%E5%8C%85)
 
+## 点播模块(录播观看)
 
 ## FAQ
 
