@@ -19,7 +19,7 @@
 * [Web布局回调](https://github.com/net263/PlayerSDK/wiki/web%E5%B8%83%E5%B1%80%E5%9B%9E%E8%B0%83)
 * [关键词过滤](https://github.com/net263/PlayerSDK/wiki/%E5%85%B3%E9%94%AE%E8%AF%8D%E8%BF%87%E6%BB%A4)
 * [红包](https://github.com/net263/PlayerSDK/wiki/%E7%BA%A2%E5%8C%85)
-
+* [用户状态](https://github.com/net263/PlayerSDK/wiki/%E7%94%A8%E6%88%B7%E7%8A%B6%E6%80%81)
 ## 点播模块(录播)
 
 * [参数配置-点播](https://github.com/net263/PlayerSDK/wiki/%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE---%E7%82%B9%E6%92%AD)
