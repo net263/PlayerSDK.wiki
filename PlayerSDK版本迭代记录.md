@@ -13,7 +13,7 @@
 | 2019/7/12  | 3.7.5  | 修改打赏的调用逻辑，独立到GSRewardKit                                                                                                                                  | Sheng Peng |
 | 2019/9/10  | 3.7.7  | 模拟器不再可运行，支持x86_64和i386架构下的动态库化                                                                                                                     | Sheng Peng |
 | 2019/12/25 | 3.7.9  | 增加红包模块                                                                                                                                                           | Sheng Peng |
-| 2020/04/20 | 3.7.10 | 1. 增加Cocoapods 集成支持 2. 添加GitHub库供下载 3. 解决OBS推流时音频卡顿问题 4. OS直播分屏样式修复4G网络播放提示弹框弹框时机不正常的问题 6. 修复标注错误颜色数据的问题 | Sheng Peng |
+| 2020/04/20 | 3.7.10 | 1. 增加Cocoapods 集成支持 2. 添加GitHub库供下载 3. 解决OBS推流时音频卡顿问题 4. iOS直播分屏样式修复 5.4G网络播放提示弹框弹框时机不正常的问题 6. 修复标注错误颜色数据的问题 | Sheng Peng |
 
 
 > To 开发者:请使用 [Markdown表格工具](http://www.tablesgenerator.com/markdown_tables#) 来方便你生成表格.
