@@ -3,6 +3,7 @@ Welcome to the PlayerSDK wiki!
 ## SDK介绍
 
 * [PlayerSDK介绍](https://github.com/net263/PlayerSDK/wiki/PlayerSDK%E4%BB%8B%E7%BB%8D)
+* [集成方式](https://github.com/net263/PlayerSDK/wiki/%E9%9B%86%E6%88%90%E6%96%B9%E5%BC%8F)
 * [版本迭代记录](https://github.com/net263/PlayerSDK/wiki/PlayerSDK%E7%89%88%E6%9C%AC%E8%BF%AD%E4%BB%A3%E8%AE%B0%E5%BD%95)
 
 ## 如何开始
